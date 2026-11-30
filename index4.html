@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Online Store</title>
+    <link rel="stylesheet" href="style4.css">
+</head>
+
+<body>
+
+    <header>
+        <h1 id="heading">ShopEase Online Store</h1>
+        <p>Welcome! Shop your favourite products.</p>
+
+        <button id="themeBtn">Change Theme</button>
+    </header>
+
+    <nav>
+        <button onclick="showMessage()">Home</button>
+        <button onclick="showProducts()">Products</button>
+        <button onclick="showCart()">Cart</button>
+    </nav>
+
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="product">
+            <img id="img1"
+            src="https://placehold.co/200x150?text=Headphones"
+            alt="Headphones">
+
+            <h3 class="productName">Headphones</h3>
+            <p>Price: Rs. 1500</p>
+            <button onclick="addToCart('Headphones',1500)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img id="img2"
+            src="https://placehold.co/200x150?text=Smartphone"
+            alt="Smartphone">
+
+            <h3 class="productName">Smartphone</h3>
+            <p>Price: Rs. 12000</p>
+            <button onclick="addToCart('Smartphone',12000)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="product">
+            <img id="img3"
+            src="https://placehold.co/200x150?text=Watch"
+            alt="Watch">
+
+            <h3 class="productName">Smart Watch</h3>
+            <p>Price: Rs. 2500</p>
+            <button onclick="addToCart('Smart Watch',2500)">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+
+    <h2>Shopping Cart</h2>
+
+    <ul id="cartList">
+        <li>No products added yet.</li>
+    </ul>
+
+    <h3 id="total">Total Amount: Rs. 0</h3>
+
+    <button id="removeBtn">Remove Last Product</button>
+
+    <hr>
+
+    <h2>Customer Feedback</h2>
+
+    <form id="feedbackForm">
+
+        <label>Enter Your Name:</label>
+        <input type="text" id="username"
+        placeholder="Enter your name">
+
+        <br><br>
+
+        <label>Select Your Favourite Category:</label>
+
+        <select id="category">
+            <option value="">Select Category</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Fashion">Fashion</option>
+            <option value="Accessories">Accessories</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+    <p id="message"></p>
+
+    <h2>Live Search</h2>
+
+    <input type="text" id="search"
+    placeholder="Search for a product">
+
+    <p id="searchMessage">Start typing to search products.</p>
+
+    <h2>Dynamic Product Section</h2>
+
+    <button id="addBtn">Add New Product</button>
+    <button id="replaceBtn">Replace Heading</button>
+
+    <p id="mouseMessage">Move your mouse over this text.</p>
+
+    <p id="keyMessage">Press any key on your keyboard.</p>
+
+    <footer>
+        <p>© 2026 ShopEase Online Store</p>
+    </footer>
+
+    <script src="script4.js"></script>
+
+</body>
+</html>
