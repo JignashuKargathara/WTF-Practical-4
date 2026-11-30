@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive To-Do List</title>
+    <link rel="stylesheet" href="4_sp3.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My To-Do List</h1>
+        <p>Manage Your Daily Tasks</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Add New Task</h2>
+
+        <input type="text" id="taskInput"
+        placeholder="Enter your task">
+
+        <button id="addBtn">Add Task</button>
+
+        <p id="message"></p>
+
+        <h2>My Tasks</h2>
+
+        <ul id="taskList">
+        </ul>
+
+        <div class="summary">
+
+            <p>Total Tasks: <span id="total">0</span></p>
+
+            <p>Completed Tasks: <span id="completed">0</span></p>
+
+        </div>
+
+        <button id="clearBtn">Clear All Tasks</button>
+
+    </div>
+
+    <footer>
+        <p>Interactive To-Do List Application</p>
+    </footer>
+
+    <script src="4_sp3.js"></script>
+
+</body>
+</html>
