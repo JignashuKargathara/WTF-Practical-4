@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Movie Ticket Booking</title>
+    <link rel="stylesheet" href="4_sp2.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Movie Ticket Booking</h1>
+        <p>Book Your Favourite Movie Seats</p>
+    </header>
+
+    <h2>Select Your Movie</h2>
+
+    <select id="movie">
+        <option value="200">Avengers - Rs. 200</option>
+        <option value="250">Avatar - Rs. 250</option>
+        <option value="180">Inception - Rs. 180</option>
+    </select>
+
+    <h2>Select Your Seats</h2>
+
+    <div class="screen">
+        SCREEN THIS WAY
+    </div>
+
+    <div class="seats" id="seats">
+
+        <div class="row">
+            <button class="seat">1</button>
+            <button class="seat">2</button>
+            <button class="seat booked">3</button>
+            <button class="seat">4</button>
+            <button class="seat">5</button>
+        </div>
+
+        <div class="row">
+            <button class="seat">6</button>
+            <button class="seat">7</button>
+            <button class="seat">8</button>
+            <button class="seat booked">9</button>
+            <button class="seat">10</button>
+        </div>
+
+        <div class="row">
+            <button class="seat">11</button>
+            <button class="seat">12</button>
+            <button class="seat">13</button>
+            <button class="seat">14</button>
+            <button class="seat">15</button>
+        </div>
+
+        <div class="row">
+            <button class="seat">16</button>
+            <button class="seat">17</button>
+            <button class="seat">18</button>
+            <button class="seat">19</button>
+            <button class="seat">20</button>
+        </div>
+
+    </div>
+
+    <div class="legend">
+        <span class="available"></span> Available
+
+        <span class="selected"></span> Selected
+
+        <span class="booked-seat"></span> Booked
+    </div>
+
+    <h2>Booking Summary</h2>
+
+    <div class="summary">
+
+        <p>Movie: <span id="movieName">Avengers</span></p>
+
+        <p>Selected Seats: <span id="selectedSeats">None</span></p>
+
+        <p>Total Seats: <span id="totalSeats">0</span></p>
+
+        <h3>Total Amount: Rs. <span id="totalAmount">0</span></h3>
+
+        <button id="bookBtn">Confirm Booking</button>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="4_sp2.js"></script>
+
+</body>
+</html>

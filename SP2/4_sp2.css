@@ -1,0 +1,117 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: #333;
+    margin-top: 25px;
+}
+
+select {
+    padding: 10px;
+    font-size: 15px;
+}
+
+.screen {
+    background-color: #2874f0;
+    color: white;
+    width: 300px;
+    padding: 10px;
+    margin: 20px auto;
+    border-radius: 5px;
+}
+
+.seats {
+    margin: 20px;
+}
+
+.row {
+    margin: 10px;
+}
+
+.seat {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin: 5px;
+    width: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.seat:hover {
+    background-color: #388e3c;
+}
+
+.seat.selected {
+    background-color: #2874f0;
+}
+
+.seat.booked {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+.legend {
+    margin: 20px;
+}
+
+.legend span {
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    margin-left: 15px;
+}
+
+.available {
+    background-color: #4caf50;
+}
+
+.selected {
+    background-color: #2874f0;
+}
+
+.booked-seat {
+    background-color: #999;
+}
+
+.summary {
+    background-color: white;
+    width: 350px;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px gray;
+}
+
+button {
+    cursor: pointer;
+}
+
+#bookBtn {
+    background-color: #2874f0;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+}
+
+#bookBtn:hover {
+    background-color: #1555bd;
+}
+
+#message {
+    color: green;
+    font-weight: bold;
+}
