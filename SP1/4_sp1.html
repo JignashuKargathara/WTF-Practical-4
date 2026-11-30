@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance Dashboard</title>
+    <link rel="stylesheet" href="4_sp1.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Attendance Dashboard</h1>
+        <p>Manage Student Attendance Easily</p>
+    </header>
+
+    <h2>Attendance Records</h2>
+
+    <table>
+        <tr>
+            <th>Roll No.</th>
+            <th>Student Name</th>
+            <th>Attendance Status</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td id="status1">Not Marked</td>
+            <td>
+                <button onclick="markAttendance(1, 'Present')">
+                    Present
+                </button>
+
+                <button onclick="markAttendance(1, 'Absent')">
+                    Absent
+                </button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Amit</td>
+            <td id="status2">Not Marked</td>
+            <td>
+                <button onclick="markAttendance(2, 'Present')">
+                    Present
+                </button>
+
+                <button onclick="markAttendance(2, 'Absent')">
+                    Absent
+                </button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Priya</td>
+            <td id="status3">Not Marked</td>
+            <td>
+                <button onclick="markAttendance(3, 'Present')">
+                    Present
+                </button>
+
+                <button onclick="markAttendance(3, 'Absent')">
+                    Absent
+                </button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Neha</td>
+            <td id="status4">Not Marked</td>
+            <td>
+                <button onclick="markAttendance(4, 'Present')">
+                    Present
+                </button>
+
+                <button onclick="markAttendance(4, 'Absent')">
+                    Absent
+                </button>
+            </td>
+        </tr>
+
+        <tr>
+            <td>105</td>
+            <td>Jay</td>
+            <td id="status5">Not Marked</td>
+            <td>
+                <button onclick="markAttendance(5, 'Present')">
+                    Present
+                </button>
+
+                <button onclick="markAttendance(5, 'Absent')">
+                    Absent
+                </button>
+            </td>
+        </tr>
+
+    </table>
+
+    <h2>Attendance Summary</h2>
+
+    <div class="summary">
+
+        <div class="box">
+            <h3>Total Students</h3>
+            <p id="total">5</p>
+        </div>
+
+        <div class="box">
+            <h3>Present</h3>
+            <p id="present">0</p>
+        </div>
+
+        <div class="box">
+            <h3>Absent</h3>
+            <p id="absent">0</p>
+        </div>
+
+        <div class="box">
+            <h3>Attendance %</h3>
+            <p id="percentage">0%</p>
+        </div>
+
+    </div>
+
+    <button id="resetBtn">Reset Attendance</button>
+
+    <p id="message"></p>
+
+    <footer>
+        <p>Student Attendance Management System</p>
+    </footer>
+
+    <script src="4_sp1.js"></script>
+
+</body>
+</html>
